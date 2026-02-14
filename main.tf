@@ -26,7 +26,7 @@ tags={
 
 
 
-Name="staticwebsitebucket"
+Name="bucket-proj2"
 
 
 
